@@ -1,0 +1,37 @@
+## API version 1.2 (Bổ sung thêm các API)
+### 1. Lấy danh sách dcom 
+* URL: [host]:[port]/api/v1/dongles/all
+* Method: GET
+
+### 2. Thay đổi ip theo port
+* URL: [host]:[port]/reset?proxy=[proxy port]
+* Method: GET | POST
+* Ví dụ: http://192.168.10.111:6868/reset?proxy=4000
+
+### 3. Thay đổi ip theo theo proxy
+
+* URL: [host]:[port]/reset?proxy=[proxy ip:port]
+* Method: GET/POST
+* Ví dụ: http://192.168.10.111:6868/reset?proxy=192.168.10.111:4000
+
+### 4. Thay đổi ip của tất cả dcom
+
+* URL: [host]:[post]/reset/all
+* Method: GET | POST
+* Ví dụ: http://192.168.10.111:6868/reset/all
+
+## API version 1.0
+
+### 1. Lấy danh sách dcom 
+* URL: [host]:[port]/api/v1/dongles/all
+* Method: GET
+
+### 2. Thay đổi ip theo theo dcom id
+
+* URL: [host]:[port]/reset/id/{id}
+* Method: GET | POST
+* Ví dụ: http://192.168.10.111:6868/reset/id/eth1
+
+### 3. Reboot dcom
+* URL: [host]:[port]/api/v1/{dongle id}/reboot
+* Method: GET | POST
