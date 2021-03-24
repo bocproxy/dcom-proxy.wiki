@@ -19,11 +19,18 @@
 * Method: GET/POST
 * Ví dụ: http://192.168.10.111:6868/reset?proxy=192.168.10.111:4000
 
-### 4. Thay đổi ip của tất cả dcom
+### 4. Kiểm tra trạng thái proxy
 
-* URL: [host]:[post]/reset/all
+* URL: [host]:[port]/status?proxy=[proxy ip:port]
+* Method: GET/POST
+* Response: {status: true} nếu proxy đang hoạt động
+* Ví dụ: http://192.168.10.111:6868/status?proxy=192.168.10.111:4000
+
+### 5. Thay đổi ip của tất cả dcom
+
+* URL: [host]:[post]/reset_all
 * Method: GET | POST
-* Ví dụ: http://192.168.10.111:6868/reset/all
+* Ví dụ: http://192.168.10.111:6868/reset_all
 
 ## API version 1.0
 
