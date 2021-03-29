@@ -4,8 +4,8 @@
 * Method: GET
 
 ## API version 1.2 (Bổ sung thêm các API)
-### 1. Lấy danh sách dcom 
-* URL: [host]:[port]/api/v1/dongles/all
+### 1. Lấy danh sách proxy
+* URL: [host]:[port]/proxy_list
 * Method: GET
 
 ### 2. Thay đổi ip theo port
